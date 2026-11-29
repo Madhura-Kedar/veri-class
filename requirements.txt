@@ -1,0 +1,18 @@
+# Utility libraries
+numpy
+pandas
+# Face recognition libraries
+dlib-bin
+scikit-learn
+
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+# Database libraries
+supabase
+bcrypt
+
+segno # QR code generation library
+pillow # Image processing libraries
+
+streamlit # Web app framework
