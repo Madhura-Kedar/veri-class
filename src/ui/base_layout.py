@@ -172,12 +172,14 @@ def style_base_layout():
             border: none !important;
             transition: transform 0.25s ease-in-out !important;
             }
+
             /* Fix Tertiary Button Text Visibility */
 
-            button[kind="tertiary"] p,
-            button[kind="tertiary"] span {
-                color: white !important;
-                -webkit-text-fill-color: white !important;
+            .stApp button[kind="tertiary"] [data-testid="stMarkdownContainer"],
+            .stApp button[kind="tertiary"] [data-testid="stMarkdownContainer"] p,
+            .stApp button[kind="tertiary"] [data-testid="stMarkdownContainer"] span {
+                color: #FFFFFF !important;
+                -webkit-text-fill-color: #FFFFFF !important;
                 opacity: 1 !important;
             }
 
