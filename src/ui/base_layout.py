@@ -39,6 +39,12 @@ def style_background_dashboard():
             .stApp {
                 background: #F4F7FF !important;
             }
+            .stApp h1,
+            .stApp h2,
+            .stApp h3 {
+                color: #172554 !important;
+                -webkit-text-fill-color: #172554 !important;
+            }
 
         </style>
     """, unsafe_allow_html=True)
