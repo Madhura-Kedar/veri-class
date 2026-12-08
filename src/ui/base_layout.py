@@ -165,12 +165,20 @@ def style_base_layout():
             /* Tertiary Buttons - Navy */
 
             button[kind="tertiary"] {
-                border-radius: 1.5rem !important;
-                background-color: #172554 !important;
+            border-radius: 1.5rem !important;
+            background-color: #172554 !important;
+            color: white !important;
+            padding: 10px 20px !important;
+            border: none !important;
+            transition: transform 0.25s ease-in-out !important;
+            }
+            /* Fix Tertiary Button Text Visibility */
+
+            button[kind="tertiary"] p,
+            button[kind="tertiary"] span {
                 color: white !important;
-                padding: 10px 20px !important;
-                border: none !important;
-                transition: transform 0.25s ease-in-out !important;
+                -webkit-text-fill-color: white !important;
+                opacity: 1 !important;
             }
 
 
