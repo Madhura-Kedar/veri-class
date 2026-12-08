@@ -58,7 +58,7 @@ def style_base_layout():
 
             /* Hide Streamlit Header */
 
-            header[data-testid="stHeader"] {
+           /* header[data-testid="stHeader"] {
                 display: none !important;
             }
 
@@ -73,7 +73,7 @@ def style_base_layout():
             [data-testid="stDecoration"] {
                 display: none !important;
             }
-
+*/
             footer {
                 visibility: hidden !important;
             }

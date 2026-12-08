@@ -8,7 +8,7 @@ from src.components.dialog_auto_enroll import auto_enroll_dialog
 
 def main():
     st.set_page_config(
-        page_title= 'SnapClass - Making Attendance faster using AI',
+        page_title= 'VeriClass - Making Attendance faster using AI',
         page_icon='https://i.ibb.co/Zpy5thxC/logo.png'
     )
     # Initialize session state
