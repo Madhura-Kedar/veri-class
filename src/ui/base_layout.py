@@ -36,56 +36,13 @@ def style_background_dashboard():
     st.markdown("""
         <style>
 
-            /* Dashboard Background */
             .stApp {
                 background: #F4F7FF !important;
-                color: #172554 !important;
-            }
-
-            /* Dashboard Headings */
-            .stApp h1,
-            .stApp h2,
-            .stApp h3,
-            .stApp h4 {
-                color: #172554 !important;
-                opacity: 1 !important;
-            }
-
-            /* Markdown Text */
-            .stApp [data-testid="stMarkdownContainer"],
-            .stApp [data-testid="stMarkdownContainer"] p {
-                color: #172554 !important;
-                opacity: 1 !important;
-            }
-
-            /* Widget Labels */
-            .stApp [data-testid="stWidgetLabel"],
-            .stApp [data-testid="stWidgetLabel"] p {
-                color: #172554 !important;
-                opacity: 1 !important;
-            }
-
-            /* Captions */
-            .stApp [data-testid="stCaptionContainer"] {
-                color: #334155 !important;
-                opacity: 1 !important;
-            }
-
-            /* Input Text */
-            .stApp input,
-            .stApp textarea {
-                color: #172554 !important;
-            }
-
-            /* Input Placeholders */
-            .stApp input::placeholder,
-            .stApp textarea::placeholder {
-                color: #64748B !important;
-                opacity: 1 !important;
             }
 
         </style>
     """, unsafe_allow_html=True)
+
 
 
 def style_base_layout():
@@ -93,7 +50,7 @@ def style_base_layout():
     st.markdown("""
         <style>
 
-            /* Google Fonts */
+            /* Google Fonts - KEEP THESE FIRST */
 
             @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
             @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
@@ -120,7 +77,6 @@ def style_base_layout():
             footer {
                 visibility: hidden !important;
             }
-
 
             /* Remove Extra Top Spacing */
 
@@ -190,51 +146,6 @@ def style_base_layout():
 
             button:hover {
                 transform: scale(1.05);
-            }
-
-
-            /* MOBILE RESPONSIVENESS */
-
-            @media screen and (max-width: 768px) {
-
-                .block-container {
-                    padding-top: 1rem !important;
-                    padding-left: 1rem !important;
-                    padding-right: 1rem !important;
-                }
-
-                h1 {
-                    font-size: 2rem !important;
-                    line-height: 1.2 !important;
-                }
-
-                h2 {
-                    font-size: 1.5rem !important;
-                    line-height: 1.2 !important;
-                }
-
-                h3 {
-                    font-size: 1.2rem !important;
-                    line-height: 1.3 !important;
-                }
-
-                .stApp div[data-testid="stColumn"] {
-                    padding: 1rem !important;
-                    border-radius: 1.5rem !important;
-                    min-width: 0 !important;
-                }
-
-                button {
-                    max-width: 100% !important;
-                    white-space: normal !important;
-                    font-size: 0.9rem !important;
-                }
-
-                img {
-                    max-width: 100%;
-                    height: auto;
-                }
-
             }
 
         </style>
