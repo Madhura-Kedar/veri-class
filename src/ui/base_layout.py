@@ -41,9 +41,35 @@ def style_background_dashboard():
             }
             .stApp h1,
             .stApp h2,
-            .stApp h3 {
+            .stApp h3 ,
+            .stApp h4{
                 color: #172554 !important;
                 -webkit-text-fill-color: #172554 !important;
+            }
+            /* Input labels and widget labels */
+            .stApp [data-testid="stWidgetLabel"],
+            .stApp [data-testid="stWidgetLabel"] p,
+            .stApp label {
+                color: #172554 !important;
+                -webkit-text-fill-color: #172554 !important;
+                opacity: 1 !important;
+            }
+
+            /* Normal text and markdown */
+            .stApp [data-testid="stMarkdownContainer"],
+            .stApp [data-testid="stMarkdownContainer"] p,
+            .stApp [data-testid="stMarkdownContainer"] span {
+                color: #172554 !important;
+                -webkit-text-fill-color: #172554 !important;
+                opacity: 1 !important;
+            }
+
+            /* Captions and instructions */
+            .stApp [data-testid="stCaptionContainer"],
+            .stApp [data-testid="stCaptionContainer"] p {
+                color: #334155 !important;
+                -webkit-text-fill-color: #334155 !important;
+                opacity: 1 !important;
             }
 
         </style>
