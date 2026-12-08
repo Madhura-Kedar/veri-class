@@ -1,3 +1,4 @@
+streamlit # Web app framework
 # Utility libraries
 numpy
 pandas
@@ -15,7 +16,7 @@ bcrypt
 segno # QR code generation library
 pillow # Image processing libraries
 
-streamlit # Web app framework
+
 
 librosa # Audio processing library
 resemblyzer # creates embeddings for audio files

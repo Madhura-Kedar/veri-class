@@ -19,7 +19,7 @@ def get_voice_embedding(audio_bytes):
         embedding = encoder.embed_utterance(wav)
         return embedding.tolist()
     except Exception as e:
-        st.error('Voice recog error')
+        st.error(f'Voice recog error{e}')
         return None
     
 
@@ -53,7 +53,9 @@ def process_bulk_audio(audio_bytes, candidates_dict, threshold=0.65):
         segments = librosa.effects.split(audio, top_db=30)
 
         identified_results = {}
-
+        print("Audio duration:", len(audio) / sr)
+        print("Detected segments:", len(segments))
+        print("Candidate student IDs:", list(candidates_dict.keys()))
 
         for start, end in segments:
 
@@ -65,13 +67,13 @@ def process_bulk_audio(audio_bytes, candidates_dict, threshold=0.65):
 
 
             sid, score = identify_speaker(embedding, candidates_dict, threshold)
-
+            print("Predicted ID:", sid, "Score:", score)
             if sid:
                 if sid not in identified_results or score > identified_results[sid]:
                     identified_results[sid] = score
 
         return identified_results
     except Exception as e:
-        st.error('Bulk process error')
+        st.error(f'Bulk process error: {e}')
         return {}
 

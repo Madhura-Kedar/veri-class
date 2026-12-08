@@ -1,5 +1,5 @@
-import streamlit as st
 
+import streamlit as st
 
 
 def style_background_home():
@@ -7,106 +7,146 @@ def style_background_home():
     st.markdown("""
         <style>
 
-                .stApp {
-                    background: #5865F2 !important;
-                }
+            .stApp {
+                background: #172554 !important;
+            }
 
-                .stApp div[data-testid="stColumn"]{
-                    background-color:#E0E3FF !important;
-                    padding:2.5rem !important;
-                    border-radius: 5rem !important;
-                    }
-        </style>  
+            .stApp div[data-testid="stColumn"] {
+                background-color: #DCEBFF !important;
+                padding: 2.5rem !important;
+                border-radius: 3rem !important;
+            }
 
-                """
-            ,unsafe_allow_html=True)
-    
+            .stApp h1 {
+                color: white !important;
+            }
+
+            .stApp div[data-testid="stColumn"] h1,
+            .stApp div[data-testid="stColumn"] h2,
+            .stApp div[data-testid="stColumn"] h3 {
+                color: #172554 !important;
+            }
+
+        </style>
+    """, unsafe_allow_html=True)
+
 
 def style_background_dashboard():
 
     st.markdown("""
         <style>
 
-                .stApp {
-                    background: #E0E3FF !important;
-                }
+            .stApp {
+                background: #F4F7FF !important;
+            }
 
-        </style>  
+        </style>
+    """, unsafe_allow_html=True)
 
-                """
-            ,unsafe_allow_html=True)
-    
 
-    
 
 def style_base_layout():
-# asdasd
+
     st.markdown("""
         <style>
-        @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
-        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 
-                
-         /* Hide Top Bar of streamlit */
-            
-            ##MainMenu, footer, header {
-             #   visibility: hidden;
-            #}
-                
-            #.block-container {
-             #   padding-top:1.5rem !important;    
-            #}
+            /* Google Fonts - KEEP THESE FIRST */
+
+            @import url('https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979&display=swap');
+            @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+            /* Hide Streamlit Header */
+
+            header[data-testid="stHeader"] {
+                display: none !important;
+            }
+
+            [data-testid="stToolbar"] {
+                display: none !important;
+            }
+
+            [data-testid="stStatusWidget"] {
+                display: none !important;
+            }
+
+            [data-testid="stDecoration"] {
+                display: none !important;
+            }
+
+            footer {
+                visibility: hidden !important;
+            }
+
+            /* Remove Extra Top Spacing */
+
+            .block-container {
+                padding-top: 0rem !important;
+            }
+
+
+            /* Headings */
 
             h1 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 3.5rem !important;
-                line-height:1.1 1important;
-                margin-bottom:0rem !important;
+                line-height: 1.1 !important;
+                margin-bottom: 0rem !important;
             }
-                
 
             h2 {
                 font-family: 'Climate Crisis', sans-serif !important;
                 font-size: 2rem !important;
-                line-height:0.9 !important;
-                margin-bottom:0rem !important;
+                line-height: 0.9 !important;
+                margin-bottom: 0rem !important;
             }
-                
-            h3, h4, p {
-                font-family: 'Outfit', sans-serif;    
+
+            h3, h4, p, label {
+                font-family: 'Outfit', sans-serif !important;
             }
-                
 
-            button{
+
+            /* Primary Buttons - Blue */
+
+            button {
                 border-radius: 1.5rem !important;
-                background-color: #5865F2 !important;
+                background-color: #4169E1 !important;
                 color: white !important;
                 padding: 10px 20px !important;
                 border: none !important;
                 transition: transform 0.25s ease-in-out !important;
-                }
+            }
 
-            button[kind="secondary"]{
+
+            /* Secondary Buttons - Yellow */
+
+            button[kind="secondary"] {
                 border-radius: 1.5rem !important;
-                background-color: #EB459E !important;
+                background-color: #FACC15 !important;
+                color: #172554 !important;
+                padding: 10px 20px !important;
+                border: none !important;
+                transition: transform 0.25s ease-in-out !important;
+            }
+
+
+            /* Tertiary Buttons - Navy */
+
+            button[kind="tertiary"] {
+                border-radius: 1.5rem !important;
+                background-color: #172554 !important;
                 color: white !important;
                 padding: 10px 20px !important;
                 border: none !important;
                 transition: transform 0.25s ease-in-out !important;
-                }
+            }
 
-            button[kind="tertiary"]{
-                border-radius: 1.5rem !important;
-                background-color: black !important;
-                color: white !important;
-                padding: 10px 20px !important;
-                border: none !important;
-                transition: transform 0.25s ease-in-out !important;
-                }
 
-            button:hover{
-                transform :scale(1.05)}
-        </style>  
+            /* Hover Effect */
 
-                """
-            ,unsafe_allow_html=True)
+            button:hover {
+                transform: scale(1.05);
+            }
+
+        </style>
+    """, unsafe_allow_html=True)

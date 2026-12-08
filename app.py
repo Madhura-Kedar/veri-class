@@ -7,7 +7,10 @@ from src.components.dialog_auto_enroll import auto_enroll_dialog
 
 
 def main():
-
+    st.set_page_config(
+        page_title= 'SnapClass - Making Attendance faster using AI',
+        page_icon='https://i.ibb.co/Zpy5thxC/logo.png'
+    )
     # Initialize session state
     if "login_type" not in st.session_state:
         st.session_state["login_type"] = None
@@ -16,7 +19,7 @@ def main():
     join_code = st.query_params.get("joincode")
 
     # If QR code is scanned, open student login
-    if join_code and not st.session_state.get("is_logged_in"):
+    if join_code and not st.session_state.get("is_logged_in") and not st.session_state.get("back_to_home"):
         st.session_state["login_type"] = "student"
 
     # Navigate to respective screen

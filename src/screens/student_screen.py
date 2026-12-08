@@ -92,8 +92,15 @@ def student_screen():
     with c1:
         header_dashboard()
     with c2:
-        if st.button("Go back to Home ", type="secondary", key="student_login_back",shortcut="control+backspace"):
+        if st.button("Go back to Home", type="secondary", key="student_login_back",shortcut="control+backspace"):
+            
+
             st.session_state["login_type"] = None
+            st.session_state["is_logged_in"] = False
+            st.session_state.pop("student_data", None)
+
+            if "joincode" in st.query_params:
+                del st.query_params["joincode"]
             st.rerun()
     
     st.header("Login using FaceID", text_alignment="center")
@@ -101,7 +108,7 @@ def student_screen():
     st.space()
 
     show_registeration = False
-    photo_source= st.camera_input("Position your face in the ceneter")
+    photo_source= st.camera_input("Position your face in the center")
 
     if photo_source:
         img = np.array(Image.open(photo_source))
