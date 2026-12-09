@@ -124,4 +124,4 @@ VeriClass stores face encodings and voice embeddings (numerical vectors) rather 
 **Madhura**
 Computer Engineering Student | AI/ML
 
-🔗 [LinkedIn](https://linkedin.com/in/your-profile) · 💻 [GitHub](https://github.com/your-username)
+🔗 [LinkedIn](https://www.linkedin.com/in/madhura-kedar-55408b37a/) · 💻 [GitHub](https://github.com/Madhura-Kedar)
