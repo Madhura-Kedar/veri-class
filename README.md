@@ -4,6 +4,7 @@ Take attendance in seconds using **face recognition** and **voice biometrics**. 
 
 🔗 **Live App:** https://veri-class.streamlit.app/
 🌐 **Landing Page:** https://veri-class-landing-page-48vm.vercel.app/
+
 ---
 
 ## ✨ Features
